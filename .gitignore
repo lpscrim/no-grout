@@ -42,3 +42,11 @@ next-env.d.ts
 
 # sanity studio build output
 /dist
+
+# editor, tooling and build output
+.sanity/
+.vscode/
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
